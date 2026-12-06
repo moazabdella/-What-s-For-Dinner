@@ -1,0 +1,157 @@
+/*
+   Responsive: (max-width: 991.98px)
+  */
+@media (max-width: 991.98px) {
+  .card.overflow-hidden {
+    overflow: visible;
+  }
+
+  .recipe-card-row {
+    height: auto;
+  }
+
+  .recipe-card-row > [class^="col-lg"] {
+    height: auto;
+  }
+
+  
+  .col-lg-5 {
+    margin-bottom: 0;
+  }
+
+  .card-media {
+    height: 340px;
+    border-radius: 1rem 1rem 0 0;
+  }
+
+  .recipe-details-col {
+    height: auto;
+    overflow-y: visible;
+    padding-top: 1.5rem;
+  }
+
+  .tab-content {
+    height: 280px;
+  }
+
+  .fn-s-45 {
+    font-size: 32px;
+  }
+
+  .fn-s-18 {
+    font-size: 16px;
+  }
+}
+
+/* 
+   Responsive: Mobile (max-width: 767.98px)
+ */
+@media (max-width: 767.98px) {
+  .card-media {
+    height: 280px;
+  }
+
+  .fn-s-45 {
+    font-size: 26px;
+  }
+
+  .fn-s-24 {
+    font-size: 20px;
+  }
+
+  .tab-content {
+    height: 260px;
+    font-size: 14px;
+  }
+  #recipeTabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  #recipeTabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  #recipeTabs .nav-item {
+    flex-shrink: 0;
+  }
+
+  #recipeTabs .nav-link {
+    font-size: 14px;
+    padding: 8px 14px;
+    white-space: nowrap;
+  }
+
+  .position-absolute.bottom-0 {
+    padding: 0.75rem !important;
+  }
+
+  .position-absolute.bottom-0 p {
+    font-size: 12px;
+  }
+
+  .position-absolute.bottom-0 i {
+    font-size: 14px;
+  }
+
+  .position-absolute.top-0 {
+    font-size: 13px;
+  }
+
+  .shuffle-recipe-btn {
+    width: 100%;
+    justify-content: center;
+    left: 0;
+    bottom: 0;
+    margin-top: 1rem;
+    padding: 12px !important;
+  }
+}
+
+/* 
+   Responsive: Extra small (max-width: 575.98px)*/
+
+@media (max-width: 575.98px) {
+  .card-media {
+    height: 240px;
+  }
+
+  .fn-s-45 {
+    font-size: 22px;
+  }
+
+  .fn-s-18 {
+    font-size: 15px;
+  }
+
+  .d-flex.justify-content-between.align-items-start {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .d-flex.justify-content-between.align-items-start > div:first-child {
+    flex: 1 1 100%;
+    margin-bottom: 0.75rem;
+  }
+
+  .d-flex.justify-content-between.align-items-start .d-flex.gap-2 {
+    margin-left: auto;
+  }
+
+  .badge-step {
+    width: 22px;
+    height: 22px;
+    font-size: 11px;
+  }
+
+  .alert.background-color-danger {
+    padding: 0.75rem;
+  }
+
+  .alert.background-color-danger p {
+    font-size: 13px !important;
+  }
+}

@@ -1,0 +1,498 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/mian.css" />
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+  <body>
+    <!-- ===== Header ===== -->
+    <header class="border-bottom bg-white">
+      <nav class="navbar navbar-expand container py-3">
+        <div class="icon-Whats-For d-flex align-items-center gap-2">
+          <span class="d-inline-flex text-white fn-s-16 rounded-circle">
+            <i class="fa-solid fa-utensils"></i>
+          </span>
+          <div>
+            <h1 class="h5 mb-0 fn-s-24 fw-bold">What's For Dinner</h1>
+            <p class="mb-0 text-muted fn-s-14">Your daily meal inspiration</p>
+          </div>
+        </div>
+
+        <div
+          class="hover-save-and-setinge ms-auto d-flex align-items-center gap-3"
+        >
+          <i class="fa-solid fa-bookmark text-color" role="button"></i>
+          <i
+            class="fa-solid fa-clock-rotate-left fs-5 text-color"
+            role="button"
+          ></i>
+          <i class="fa-solid fa-gear fs-5 text-color" role="button"></i>
+          <img
+            src="images/avatar-4.jpg"
+            alt="User avatar"
+            class="rounded-circle"
+            width="40"
+            height="40"
+          />
+        </div>
+      </nav>
+    </header>
+
+    <!-- ===== Main content ===== -->
+    <main id="Random" class="container px-4 py-4">
+      <div id="demo" class="card shadow-sm border-0 overflow-hidden rounded-4">
+        <div class="row g-0 recipe-card-row">
+          <!-- Image column -->
+          <div class="col-lg-5 position-relative bg-secondary-subtle">
+            <img
+              src="images/Bowl.jpeg"
+              alt="Shrimp Scampi"
+              class="w-100 card-media"
+              id="recipeImage"
+            />
+
+            <span
+              class="position-absolute top-0 start-0 m-3 bg-white rounded-pill px-3 py-2 shadow-sm small fw-semibold"
+            >
+              <i class="fa-solid fa-star text-warning me-1"></i>
+              <span id="recipeRating">4.8</span>
+              <span class="text-muted fw-normal">
+                (<span id="recipeReviews">356</span> reviews)</span
+              >
+            </span>
+
+            <!--الشريط اللي تحت الصوره-->
+            <div
+              class="position-absolute bottom-0 start-0 end-0 m-3 bg-white rounded-4 shadow-sm p-3"
+            >
+              <div class="row text-center">
+                <div class="col-4">
+                  <i class="fa-solid fa-clock color-orange mb-1"></i>
+                  <p class="text-muted small mb-0">Prep Time</p>
+                  <p class="fw-bold mb-0 fn-s-16" id="recipePrepTime">10 min</p>
+                </div>
+                <div class="col-4 border-start border-end">
+                  <i class="fa-solid fa-fire-burner text-danger mb-1"></i>
+                  <p class="text-muted small mb-0">Cook Time</p>
+                  <p class="fw-bold mb-0 fn-s-16" id="recipeCookTime">15 min</p>
+                </div>
+                <div class="col-4">
+                  <i class="fa-solid fa-users text-primary mb-1"></i>
+                  <p class="text-muted small mb-0">Servings</p>
+                  <p class="fw-bold mb-0 fn-s-16" id="recipeServings">
+                    2 people
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Details column -->
+          <div class="col-lg-7 recipe-details-col">
+            <article class="p-4">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="mb-2">
+                    <span
+                      class="badge fn-s-12 fw-semibold rounded-pill bg-success-subtle text-success me-1"
+                      id="recipeDifficulty"
+                      >Intermediate</span
+                    >
+                    <span
+                      class="badge fn-s-12 fw-semibold rounded-pill bg-primary-subtle text-primary"
+                      id="recipeCuisine"
+                      >Asian</span
+                    >
+                  </div>
+                  <h2 class="fw-bold display-6 fn-s-45" id="recipeTitle">
+                    Chicken Tikka Masala
+                  </h2>
+                  <p class="text-muted fn-s-18" id="recipeDescription">
+                    Rich and creamy Indian curry with tender chicken pieces
+                  </p>
+                </div>
+
+                <div class="d-flex gap-2">
+                  <button
+                    type="button"
+                    class="btn btn-warning-subtle btn-sm background-color-orange p-2 rounded-3"
+                  >
+                    <i class="fa-solid fa-bookmark color-orange"></i>
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-warning-subtle btn-sm background-color-orange rounded-3"
+                  >
+                    <i class="fa-solid fa-share-nodes color-orange"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- تنبيه وقت التحضير -->
+              <div
+                class="alert background-color-danger d-flex align-items-start gap-3 rounded-3"
+                role="alert"
+              >
+                <i
+                  class="fa-solid fa-triangle-exclamation text-danger fs-5 mt-1"
+                ></i>
+                <div>
+                  <p class="fw-bold mb-0 fn-s-14">Extended Preparation Time</p>
+                  <p class="mb-0 fn-s-14 text-danger">
+                    This recipe requires more than 45 minutes to prepare. Plan
+                    accordingly!
+                  </p>
+                </div>
+              </div>
+
+              <!-- Tabs -->
+              <nav>
+                <ul
+                  class="hover-save-and-setinge fn-s-16 nav nav-tabs py-2"
+                  id="recipeTabs"
+                  role="tablist"
+                >
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link active"
+                      id="ingredients-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#ingredients-pane"
+                      type="button"
+                      role="tab"
+                      aria-controls="ingredients-pane"
+                      aria-selected="true"
+                    >
+                      <i class="fa-solid fa-list-check me-1"></i> Ingredients
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="instructions-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#instructions-pane"
+                      type="button"
+                      role="tab"
+                      aria-controls="instructions-pane"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-book-open me-1"></i> Instructions
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="nutrition-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#nutrition-pane"
+                      type="button"
+                      role="tab"
+                      aria-controls="nutrition-pane"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-chart-pie me-1"></i> Nutrition
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="tips-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#tips-pane"
+                      type="button"
+                      role="tab"
+                      aria-controls="tips-pane"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-lightbulb me-1"></i> Chef's Tips
+                    </button>
+                  </li>
+                </ul>
+              </nav>
+
+              <div class="tab-content border rounded-4 p-3 mt-3 fn-s-16">
+                <!-- Ingredients -->
+                <section
+                  class="tab-pane fade show active"
+                  id="ingredients-pane"
+                  role="tabpanel"
+                  aria-labelledby="ingredients-tab"
+                >
+                  <ol class="list-unstyled">
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >1</span
+                      >
+                      600g chicken breast, cubed
+                    </li>
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >2</span
+                      >
+                      1 cup plain yogurt
+                    </li>
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >3</span
+                      >
+                      2 tablespoons tikka masala paste
+                    </li>
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >4</span
+                      >
+                      400ml coconut cream
+                    </li>
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >5</span
+                      >
+                      1 onion, diced
+                    </li>
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >6</span
+                      >
+                      4 cloves garlic, minced
+                    </li>
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >7</span
+                      >
+                      2 tablespoons ginger, grated
+                    </li>
+                    <li class="d-flex align-items-center gap-3 mb-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >8</span
+                      >
+                      400g canned tomatoes
+                    </li>
+                    <li class="d-flex align-items-center gap-3">
+                      <span
+                        class="badge-step d-inline-flex align-items-center justify-content-center color-orange-gradient text-white rounded-circle"
+                        >9</span
+                      >
+                      Fresh cilantro for garnish
+                    </li>
+                  </ol>
+                </section>
+
+                <!-- Instructions -->
+                <section
+                  class="tab-pane fade"
+                  id="instructions-pane"
+                  role="tabpanel"
+                  aria-labelledby="instructions-tab"
+                >
+                  <ol class="list-unstyled mb-0">
+                    <li class="d-flex align-items-start gap-3 mb-4">
+                      <span
+                        class="instruction-step d-inline-flex align-items-center justify-content-center rounded-3 fw-bold flex-shrink-0"
+                        >1</span
+                      >
+                      <span
+                        >Cook ground beef with onion and carrots until browned.
+                        Add tomatoes and simmer for 30 minutes.</span
+                      >
+                    </li>
+                    <li class="d-flex align-items-start gap-3 mb-4">
+                      <span
+                        class="instruction-step d-inline-flex align-items-center justify-content-center rounded-3 fw-bold flex-shrink-0"
+                        >2</span
+                      >
+                      <span
+                        >Cook lasagna sheets according to package directions.
+                        Drain and set aside.</span
+                      >
+                    </li>
+                    <li class="d-flex align-items-start gap-3 mb-4">
+                      <span
+                        class="instruction-step d-inline-flex align-items-center justify-content-center rounded-3 fw-bold flex-shrink-0"
+                        >3</span
+                      >
+                      <span>Preheat oven to 180°C (350°F).</span>
+                    </li>
+                    <li class="d-flex align-items-start gap-3 mb-4">
+                      <span
+                        class="instruction-step d-inline-flex align-items-center justify-content-center rounded-3 fw-bold flex-shrink-0"
+                        >4</span
+                      >
+                      <span
+                        >In a baking dish, layer: meat sauce, lasagna sheets,
+                        béchamel sauce. Repeat 3-4 times.</span
+                      >
+                    </li>
+                    <li class="d-flex align-items-start gap-3">
+                      <span
+                        class="instruction-step d-inline-flex align-items-center justify-content-center rounded-3 fw-bold flex-shrink-0"
+                        >5</span
+                      >
+                      <span
+                        >Top final layer with béchamel, mozzarella, and parmesan
+                        cheese.</span
+                      >
+                    </li>
+                  </ol>
+                </section>
+
+                <!-- Nutrition -->
+                <section
+                  class="tab-pane fade background-color-white"
+                  id="nutrition-pane"
+                  role="tabpanel"
+                  aria-labelledby="nutrition-tab"
+                >
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-center gap-3 bg-white rounded-3 p-3 shadow-sm"
+                      >
+                        <i class="fa-solid fa-fire text-danger fn-s-16"></i>
+                        <span class="flex-grow-1">Calories</span>
+                        <span class="fw-bold">450 kcal</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-center gap-3 bg-white rounded-3 p-3 shadow-sm"
+                      >
+                        <i
+                          class="fa-solid fa-dumbbell text-primary fn-s-16"
+                        ></i>
+                        <span class="flex-grow-1">Protein</span>
+                        <span class="fw-bold">38g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-center gap-3 bg-white rounded-3 p-3 shadow-sm"
+                      >
+                        <i
+                          class="fa-solid fa-wheat-awn text-warning fn-s-16"
+                        ></i>
+                        <span class="flex-grow-1">Carbohydrates</span>
+                        <span class="fw-bold">24g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-center gap-3 bg-white rounded-3 p-3 shadow-sm"
+                      >
+                        <i class="fa-solid fa-droplet text-danger fn-s-16"></i>
+                        <span class="flex-grow-1">Fat</span>
+                        <span class="fw-bold">22g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-center gap-3 bg-white rounded-3 p-3 shadow-sm"
+                      >
+                        <i
+                          class="fa-solid fa-seedling text-success fn-s-16"
+                        ></i>
+                        <span class="flex-grow-1">Fiber</span>
+                        <span class="fw-bold">4g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-center gap-3 bg-white rounded-3 p-3 shadow-sm"
+                      >
+                        <i class="fa-solid fa-cubes text-danger fn-s-16"></i>
+                        <span class="flex-grow-1">Sodium</span>
+                        <span class="fw-bold">760mg</span>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Chef's Tips -->
+                <section
+                  class="tab-pane fade background-color-white"
+                  id="tips-pane"
+                  role="tabpanel"
+                  aria-labelledby="tips-tab"
+                >
+                  <ul class="list-unstyled mb-0">
+                    <li
+                      class="tip-item d-flex align-items-center gap-3 rounded-3 p-3 mb-3"
+                    >
+                      <span
+                        class="tip-check d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0"
+                      >
+                        <i class="fa-solid fa-check"></i>
+                      </span>
+                      <span
+                        >Make bolognese sauce a day ahead for better
+                        flavor</span
+                      >
+                    </li>
+                    <li
+                      class="tip-item d-flex align-items-center gap-3 rounded-3 p-3 mb-3"
+                    >
+                      <span
+                        class="tip-check d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0"
+                      >
+                        <i class="fa-solid fa-check"></i>
+                      </span>
+                      <span>Don't skip the resting time after baking</span>
+                    </li>
+                    <li
+                      class="tip-item d-flex align-items-center gap-3 rounded-3 p-3 mb-3"
+                    >
+                      <span
+                        class="tip-check d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0"
+                      >
+                        <i class="fa-solid fa-check"></i>
+                      </span>
+                      <span>Use fresh pasta sheets for best texture</span>
+                    </li>
+                    <li
+                      class="tip-item d-flex align-items-center gap-3 rounded-3 p-3"
+                    >
+                      <span
+                        class="tip-check d-inline-flex align-items-center justify-content-center rounded-circle flex-shrink-0"
+                      >
+                        <i class="fa-solid fa-check"></i>
+                      </span>
+                      <span>Freeze leftovers in individual portions</span>
+                    </li>
+                  </ul>
+                </section>
+              </div>
+
+              <!-- زرار تغيير الوجبة -->
+            </article>
+
+            <button
+              type="button"
+              class="shuffle-recipe-btn py-2 px-3 rounded-3 d-flex justify-content-center align-items-center"
+              onclick="shuffleRecipe()"
+              title="Try another recipe"
+            >
+              <i class="fa-solid fa-rotate g-2"></i> Try Another Recipe
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

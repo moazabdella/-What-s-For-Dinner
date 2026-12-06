@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  background-color: #fefbe9;
+}
+
+.badge-step {
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+}
+.icon-Whats-For span {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #ff690d, #fd3d2d);
+}
+.color-orange-gradient {
+  background-color: #ff6900;
+}
+.background-color-orange {
+  background-color: #ffedd4;
+}
+.background-color-orange:hover {
+  background-color: #fae3c3;
+}
+.background-color-danger {
+  background-color: #fef2f2;
+}
+.background-color-white {
+  background-color: #fff;
+
+}
+
+.color-orange {
+  color: #ff6900;
+}
+.color-body {
+  background-color: #fefbe9;
+}
+.hover-save-and-setinge i {
+  transition: 0.3s;
+  font-size: 20px;
+}
+.hover-save-and-setinge i:hover {
+  color: #ff690d;
+}
+.hover-save-and-setinge img {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #ffb86a;
+}
+.hover-save-and-setinge .nav-link,
+.hover-save-and-setinge i,
+.hover-save-and-setinge button {
+  color: #6c757d;
+  border: none;
+  transition: 0.3s;
+}
+
+.hover-save-and-setinge button:hover {
+  color: #ff690d;
+  i {
+    color: #ff690d;
+  }
+  border: none;
+}
+.hover-save-and-setinge .nav-tabs:active {
+  color: #ff690d !important;
+}
+.text-color {
+  color: #4a5565;
+}
+.fn-s-45 {
+  font-size: 40px;
+}
+.fn-s-24 {
+  font-size: 24px;
+}
+.fn-s-18 {
+  font-size: 18px;
+}
+
+.fn-s-16 {
+  font-size: 16px;
+}
+.fn-s-14 {
+  font-size: 14px;
+}
+.fn-s-12 {
+  font-size: 12px;
+}
+
+/* ===== ثبات ارتفاع الكارت + السكرول الداخلي ===== */
+.recipe-card-row {
+  height: 650px;
+}
+.tab-content {
+  height: 220px;
+  overflow-y: auto;
+  position: relative;
+}
+.tab-content::-webkit-scrollbar-track,
+.recipe-details-col::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.tab-content::-webkit-scrollbar,
+.recipe-details-col::-webkit-scrollbar {
+    width: 6px;
+}
+
+.tab-content::-webkit-scrollbar-thumb,
+.recipe-details-col::-webkit-scrollbar-thumb {
+    background-color: #FFDBD2;
+    border-radius: 10px;
+}
+
+.tab-content::-webkit-scrollbar-button,
+.recipe-details-col::-webkit-scrollbar-button {
+    display: block;
+    height: 8px;
+}
+.recipe-card-row > [class^="col-lg"] {
+  height: 100%;
+}
+
+.card-media {
+  height: 100%;
+  object-fit: cover;
+}
+
+.recipe-details-col {
+  height: 100%;
+  overflow-y: auto;
+  position: relative;
+}
+/* Chef's Tips */
+.tip-item {
+  background: #fefbe9;
+  border-left: 3px solid #ff6900;
+}
+
+.tip-check {
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  background: #ff6900;
+  color: #fff;
+}
+
+/* Instructions */
+.instruction-step {
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  background: #ff6900;
+  color: #fff;
+}
+
+/* ===== زرار تغيير الوجبة ===== */
+.shuffle-recipe-btn {
+  position: relative;
+  bottom: 16px;
+  left: 30px;
+  width: fit-content;
+  background: linear-gradient(to right, #ff6900, #fb2f35);
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease;
+}
+.shuffle-recipe-btn:hover {
+  transform: scale(1.05);
+}
+.nav #recipeTabs {
+  transition: 0.3s;
+}
+
